@@ -1,0 +1,111 @@
+/* Firefox - All rounded corners set to 2px */
+/* Put this file in: <profile folder>/chrome/userChrome.css */
+
+:root {
+  /* Newer Firefox design tokens */
+  --border-radius-small: 2px !important;
+  --border-radius-medium: 2px !important;
+  --border-radius-large: 2px !important;
+
+  /* Older / specific variables */
+  --toolbarbutton-border-radius: 2px !important;
+  --toolbarbutton-inner-padding: 6px;
+  --tab-border-radius: 2px !important;
+  --urlbar-border-radius: 2px !important;
+  --arrowpanel-border-radius: 2px !important;
+  --arrowpanel-menuitem-border-radius: 2px !important;
+  --menuitem-border-radius: 2px !important;
+  --panel-border-radius: 2px !important;
+  --content-area-border-radius: 2px !important;
+}
+
+/* Tabs */
+.tabbrowser-tab .tab-background,
+.tab-background,
+.tab-content {
+  border-radius: 2px !important;
+}
+
+/* Toolbar buttons */
+toolbarbutton,
+.toolbarbutton-1,
+.toolbarbutton-icon,
+.toolbarbutton-background,
+#nav-bar toolbarbutton .toolbarbutton-icon,
+.urlbar-page-action,
+.urlbar-icon,
+#tracking-protection-icon-container,
+#identity-box,
+#identity-box #identity-icon-box,
+#notification-popup-box {
+  border-radius: 2px !important;
+}
+
+/* URL bar and search */
+#urlbar,
+#urlbar-background,
+#urlbar-input-container,
+#searchbar,
+.searchbar-textbox,
+.urlbarView-row,
+.urlbarView-row-inner,
+.urlbarView-button,
+#urlbar-searchmode-switcher,
+.searchmode-switcher {
+  border-radius: 2px !important;
+}
+
+/* Menus and popups */
+menupopup,
+panel,
+.panel-arrowcontent,
+.panel-subview-body,
+menuitem,
+menu,
+.subviewbutton,
+.panel-banner-item,
+.PanelUI-subView,
+#appMenu-popup {
+  border-radius: 2px !important;
+}
+
+/* Sidebar, content area, find bar */
+#sidebar-box,
+#sidebar,
+#tabbrowser-tabbox,
+#tabbrowser-tabpanels,
+.browserContainer,
+.browserStack,
+browser,
+findbar,
+.findbar-textbox,
+.findbar-button {
+  border-radius: 2px !important;
+}
+
+/* Bookmarks toolbar items */
+.bookmark-item,
+#PlacesToolbarItems > .bookmark-item,
+#PlacesToolbar toolbarbutton {
+  border-radius: 2px !important;
+}
+
+/* Vertical tabs / tab groups (newer Firefox) */
+.tab-group-label,
+.tab-group-label-container,
+.tab-group-line,
+sidebar-main,
+moz-button,
+moz-toggle,
+button,
+.button {
+  border-radius: 2px !important;
+}
+
+/* Notification and permission popups */
+.notification-message,
+notification-message,
+.popup-notification-primary-button,
+.popup-notification-secondary-button {
+  border-radius: 2px !important;
+}
